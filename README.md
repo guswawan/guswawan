@@ -58,7 +58,7 @@
 </td>
 <td width="42%" valign="top">
 <h3><a href="https://github.com/pyconid/pyconid-fe">pyconid-fe</a></h3>
-<p>A selected public project.</p>
+<p>Frontend web application for PyCon Indonesia built with React Router, TypeScript, and Tailwind CSS. Contributed the dedicated speakers page route, speaker cards for the schedules section, and mobile responsiveness fixes for the ticket page.</p>
 <p><sub>JavaScript · ⭐ 7 · 🍴 20</sub></p>
 <p><a href="https://github.com/pyconid/pyconid-fe">Read the repository →</a></p>
 </td>
@@ -67,7 +67,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/guswawan/sayuraja">sayuraja</a></h3><p>Sellers often handle price inquiries from Instagram comments manually, checking product data and replying through DMs. This is simplifies that into a</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/guswawan/sayuraja">sayuraja</a></h3><p>Sellers often handle price inquiries from Instagram comments manually, checking product data and replying through DMs. This simplifies that into a structured and more efficient customer flow.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/guswawan/gamestore">gamestore</a></h3><p>Site that provides game vouchers</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/guswawan/teledrive">teledrive</a></h3><p>The Google Drive/OneDrive/etc alternative using Telegram API</p><p><sub>CSS · ⭐ 0</sub></p></td>
 </tr>

@@ -3,7 +3,7 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · guswawan</sub></p>
+<!-- <p><sub>RECRUITER SIGNAL BRIEF · guswawan</sub></p> -->
 <h1>Agus Setyawan</h1>
 <h2>SOFTWARE DEVELOPER | FULLSTACK TYPESCRIPT &amp; AI SYSTEMS</h2>
 <p>Software Developer with 5.5+ years of production experience building scalable web platforms and administrative dashboards (PaDi UMKM, serving 100,000+ MSME sellers and 90+ BUMN buyers; Inpoin Gamification, powering MyPertamina for millions of active users).<br />After diagnosing a misleading-API-response issue at PaDi UMKM that cut debugging time by more than half, expanded into TypeScript full-stack backend development, PostgreSQL schema design, RESTful API integration, and AI/LLM agentic workflows across public repositories (github.com/guswawan, github.com/Agus-AI-PE/second-brain).</p>
